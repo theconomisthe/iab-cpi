@@ -1,18 +1,18 @@
 {
-  "guncelleme_tarihi": "2026-12-17",
-  "genel_gida_endeks": 150.2276,
-  "gunluk_degisim_pct": -0.24,
-  "aylik_1_24_pct": 2.14,
-  "yillik_degisim_pct": 34.66,
+  "guncelleme_tarihi": "2026-12-18",
+  "genel_gida_endeks": 150.9457,
+  "gunluk_degisim_pct": 0.48,
+  "aylik_1_24_pct": 2.28,
+  "yillik_degisim_pct": 35.85,
   "alt_gruplar": {
-    "cekirdek_gida": 146.6025,
-    "taze_meyve_sebze": 154.5199,
-    "alkolsuz_icecekler": 152.3943
+    "cekirdek_gida": 146.344,
+    "taze_meyve_sebze": 157.4222,
+    "alkolsuz_icecekler": 157.4429
   },
   "kapsam": {
     "toplam_sku": 1854,
-    "canli_guncel": 1490,
-    "carry_forward": 358,
+    "canli_guncel": 1465,
+    "carry_forward": 383,
     "mevsimlik_cf": 6
   }
 }
